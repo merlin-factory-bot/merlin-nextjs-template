@@ -1,0 +1,8 @@
+export { HeroSection } from "./hero-section"
+export { LogoBar } from "./logo-bar"
+export { FeaturesGrid } from "./features-grid"
+export { FeatureShowcase } from "./feature-showcase"
+export { PricingSection } from "./pricing-section"
+export { Testimonials } from "./testimonials"
+export { FaqSection } from "./faq-section"
+export { CtaSection } from "./cta-section"
